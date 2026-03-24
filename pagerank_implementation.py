@@ -347,7 +347,8 @@ def fig_small_graph_structure():
     ax.set_title("4-Node Example Web Graph", fontsize=11, fontweight='bold')
     ax.axis('off')
     plt.tight_layout()
-    path = "/home/claude/fig_small_graph.png"
+    os.makedirs("/Users/kannaiyanishwaryaa/Downloads/figures", exist_ok=True)
+    path = "/Users/kannaiyanishwaryaa/Downloads/figures/fig_small_graph.png"
     plt.savefig(path, dpi=150, bbox_inches='tight')
     plt.close()
     return path
@@ -388,7 +389,8 @@ def fig_p_sensitivity():
     ax2.set_xlim(0, 1)
 
     plt.tight_layout()
-    path = "/home/claude/fig_p_sensitivity.png"
+    os.makedirs("/Users/kannaiyanishwaryaa/Downloads/figures", exist_ok=True)
+    path = "/Users/kannaiyanishwaryaa/Downloads/figures/fig_p_sensitivity.png"
     plt.savefig(path, dpi=150, bbox_inches='tight')
     plt.close()
     return path
@@ -414,7 +416,8 @@ def fig_closed_form_vs_power():
     ax.legend(fontsize=9)
     ax.grid(axis='y', alpha=0.3)
     plt.tight_layout()
-    path = "/home/claude/fig_cf_vs_power.png"
+    os.makedirs("/Users/kannaiyanishwaryaa/Downloads/figures", exist_ok=True)
+    path = "/Users/kannaiyanishwaryaa/Downloads/figures/fig_cf_vs_power.png"
     plt.savefig(path, dpi=150, bbox_inches='tight')
     plt.close()
     return path
@@ -457,7 +460,8 @@ def fig_large_graph_analysis():
     ax2.grid(alpha=0.3, which='both')
 
     plt.tight_layout()
-    path = "/home/claude/fig_large_graph.png"
+    os.makedirs("/Users/kannaiyanishwaryaa/Downloads/figures", exist_ok=True)
+    path = "/Users/kannaiyanishwaryaa/Downloads/figures/fig_large_graph.png"
     plt.savefig(path, dpi=150, bbox_inches='tight')
     plt.close()
     return path
@@ -498,7 +502,8 @@ def fig_crawl_strategy():
     ax2.grid(axis='y', alpha=0.3)
 
     plt.tight_layout()
-    path = "/home/claude/fig_crawl_strategy.png"
+    os.makedirs("/Users/kannaiyanishwaryaa/Downloads/figures", exist_ok=True)
+    path = "/Users/kannaiyanishwaryaa/Downloads/figures/fig_crawl_strategy.png"
     plt.savefig(path, dpi=150, bbox_inches='tight')
     plt.close()
     return path
@@ -534,7 +539,8 @@ def fig_p_effect_illustration():
     ax2.legend(); ax2.grid(alpha=0.3); ax2.axhline(0.25, ls='--', color='gray', alpha=0.5)
 
     plt.tight_layout()
-    path = "/home/claude/fig_p_effect.png"
+    os.makedirs("/Users/kannaiyanishwaryaa/Downloads/figures", exist_ok=True)
+    path = "/Users/kannaiyanishwaryaa/Downloads/figures/fig_p_effect.png"
     plt.savefig(path, dpi=150, bbox_inches='tight')
     plt.close()
     return path

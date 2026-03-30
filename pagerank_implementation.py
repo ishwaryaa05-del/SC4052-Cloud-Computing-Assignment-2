@@ -2,8 +2,6 @@
 PageRank Implementation - Full Assignment Solution
 Includes: Closed-form derivation, iterative power method, dataset evaluation,
          p-sensitivity analysis, and AI web crawling heuristic.
-
-Author: Assignment 2 Submission
 """
 
 import numpy as np
